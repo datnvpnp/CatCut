@@ -32,7 +32,7 @@ Everything runs directly on your PC. Install it, drop in your clips, and start e
 - 🚫 **No watermarks. No ads.** Free to use with clean exports.
 - 🔒 **100% local.** Projects, media, and offline AI models stay right on your disk.
 - 🛟 **Runs from 4 GB RAM.** Built for everyday laptops without a dedicated GPU, with built-in Proxy mode (for both 4K videos & 4K/8K/16K images) and Intel / NVIDIA / AMD hardware acceleration.
-- ✂️ **Multi-track editing.** Drag and drop, cut, trim, group clips, extract audio, and layer video, images, audio, and text smoothly at 120 FPS — what you preview is what you export.
+- ✂️ **Multi-track & Multi-Timeline.** Cut, trim, group, and layer video, images, audio, and text smoothly at 120 FPS — with multiple timeline tabs in one project. What you preview is what you export.
 - ✨ **700+ effects, filters, and transitions.** Video effects, color filters, transitions, stickers, and sound effects — all previewed live before you pick.
 - 🌀 **In, Out & Combo animations.** For video clips, images, titles, and stickers — preview every animation right on its card.
 - 🎞️ **Keyframes.** Animate position, scale, rotation, opacity, and volume smoothly over time.
@@ -41,10 +41,10 @@ Everything runs directly on your PC. Install it, drop in your clips, and start e
 - 📝 **Titles & text effects.** 100+ text styles, outlines, shadows, backgrounds, text animations, and full Vietnamese & English font support.
 - 🗣️ **Text-to-Speech.** 3,600+ AI voices in English, Vietnamese, Chinese, and many other languages — both online and offline.
 - 🎙️ **Voice cloning.** Clone any voice locally from a short audio sample, with built-in noise cleanup and automatic transcription.
-- 💬 **Auto-captions.** Generate word-synced captions offline on your PC with ready-to-use animated text styles.
+- 💬 **Auto-captions.** Generate word-synced captions offline right on your PC with GPU acceleration, animated styles, and `.srt` / `.txt` export.
 - 🔍 **Footage Finder.** Spot the most-replayed moments, batch-cut only the clips you need without downloading the full video, and send them straight into your project.
 - 📤 **Export up to 4K 60fps.** Hardware-accelerated rendering (`MP4`, `MOV`, `WebM` with custom bitrate support) for fast, sharp exports, plus full-resolution still-frame capture.
-- 🔄 **Silent 1-click OTA updates.** Starting from `v1.0.2`, updates download and apply seamlessly in-app without re-running an installer.
+- 🔄 **Silent 1-click OTA updates.** Updates detect and apply seamlessly in-app without re-running an installer.
 - 🌐 **Multi-language.** English & Vietnamese ready out of the box, switchable anytime in Settings — more languages coming soon.
 
 <br />
@@ -89,7 +89,7 @@ Everything runs directly on your PC. Install it, drop in your clips, and start e
 - 📱 **Remote control via Web / Mobile.** Connect to your desktop CatCut remotely from a browser or phone to monitor exports, review projects, and trigger edits from anywhere.
 - 📈 **Speed curves & keyframe graphs.** Visual speed ramps and smooth motion curves.
 - ⬇️ **Social media downloader.** Save videos and audio straight into your project.
-- 📝 **Video-to-text.** Local transcription and `.srt` / `.txt` script extraction.
+- 📝 **Standalone Video-to-Text workspace.** Batch-transcribe full videos and extract clean scripts/summaries outside the timeline editor (`.srt` / `.txt` subtitle export is already available inside the Editor).
 - 🍎 **Signed installer & macOS.** Code-signed Windows builds (no SmartScreen prompt) and macOS support.
 
 ## System Requirements
@@ -106,14 +106,14 @@ Everything runs directly on your PC. Install it, drop in your clips, and start e
 
 ## Download
 
-Download the official Windows 10/11 (64-bit) installer from [**GitHub Releases**](../../releases/latest) (`CatCut-Setup-1.0.2.exe` · `129.11 MB`).
+Download the official Windows 10/11 (64-bit) installer from [**GitHub Releases**](../../releases/latest) (`CatCut-Setup-1.0.3.exe` · `129.15 MB`).
 
-- **SHA-256:** `526f1123b3e6b13a0b99729f3214cd61ff074dcf2c2314fb427ebcc6dae08ef9`
-- **VirusTotal:** ✅ [**View full scan report**](https://www.virustotal.com/gui/file/526f1123b3e6b13a0b99729f3214cd61ff074dcf2c2314fb427ebcc6dae08ef9)
+- **SHA-256:** `d1ae82eaa71914e34cafbf44afca19da89a3fe397cc5e559383ed5512b7abd98`
+- **VirusTotal:** ✅ [**View full scan report**](https://www.virustotal.com/gui/file/d1ae82eaa71914e34cafbf44afca19da89a3fe397cc5e559383ed5512b7abd98)
 - **Platform:** ✅ **Windows** (64-bit)
 
 > [!NOTE]
-> **Windows SmartScreen:** Because v1.0.2 is not yet signed with a paid code-signing certificate, Windows may show a blue *"Windows protected your PC"* screen on first run. Click **More info** › **Run anyway** to install (verified on [VirusTotal](https://www.virustotal.com/gui/file/526f1123b3e6b13a0b99729f3214cd61ff074dcf2c2314fb427ebcc6dae08ef9) with matching SHA-256 above).
+> **Windows SmartScreen:** Because v1.0.3 is not yet signed with a paid code-signing certificate, Windows may show a blue *"Windows protected your PC"* screen on first run. Click **More info** › **Run anyway** to install (verified on [VirusTotal](https://www.virustotal.com/gui/file/d1ae82eaa71914e34cafbf44afca19da89a3fe397cc5e559383ed5512b7abd98) with matching SHA-256 above).
 
 ## License
 

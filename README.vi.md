@@ -32,7 +32,7 @@ Mọi thứ chạy ngay trên ổ cứng của bạn. Cài xong, kéo thả vide
 - 🚫 **Không watermark. Không quảng cáo.** Miễn phí sử dụng, xuất video sạch sẽ.
 - 🔒 **100% cục bộ.** Dự án, video và các mô hình AI ngoại tuyến đều lưu và xử lý ngay trên ổ cứng của bạn.
 - 🛟 **Chạy mượt từ RAM 4 GB.** Hoạt động tốt trên laptop không cần card rời, có sẵn chế độ xem nhẹ (Proxy tự động cho cả video 4K & ảnh 4K/8K/16K) và tăng tốc trên Intel / NVIDIA / AMD.
-- ✂️ **Cắt ghép đa lớp 120 FPS.** Kéo thả, cắt, tỉa, gộp nhóm, tách âm thanh và xếp nhiều lớp video, ảnh, âm thanh, chữ mượt mà — xem trước thế nào xuất ra đúng như vậy.
+- ✂️ **Cắt ghép đa lớp & nhiều dòng thời gian.** Kéo thả, cắt tỉa, gộp nhóm, xếp nhiều lớp mượt mà 120 FPS cùng nhiều tab dòng thời gian trong một dự án — xem trước thế nào xuất ra đúng như vậy.
 - ✨ **Hơn 700 hiệu ứng, bộ lọc và chuyển cảnh.** Gồm hiệu ứng video, bộ lọc màu, chuyển cảnh, nhãn dán và âm thanh — xem thử trực tiếp trước khi chọn.
 - 🌀 **Hoạt ảnh Vào, Ra & Kết hợp.** Cho video, ảnh, chữ và nhãn dán — di chuột xem trước ngay trên từng thẻ.
 - 🎞️ **Keyframe.** Tạo chuyển động mượt theo mốc thời gian cho vị trí, thu phóng, xoay, độ mờ và âm lượng.
@@ -41,10 +41,10 @@ Mọi thứ chạy ngay trên ổ cứng của bạn. Cài xong, kéo thả vide
 - 📝 **Chữ & Kiểu chữ nghệ thuật.** Hơn 100 mẫu hiệu ứng chữ, viền, đổ bóng, nền chữ, hoạt ảnh chữ và phông chữ Tiếng Việt đầy đủ.
 - 🗣️ **Chuyển văn bản thành giọng nói.** Hơn 3.600 giọng đọc AI Tiếng Việt, Tiếng Anh, Tiếng Trung và nhiều ngôn ngữ khác (cả trực tuyến lẫn ngoại tuyến).
 - 🎙️ **Nhân bản giọng nói.** Tạo giọng đọc ngay trên máy từ một đoạn mẫu ngắn, tích hợp lọc nhiễu và tự nhận diện lời thoại.
-- 💬 **Phụ đề tự động.** Tạo phụ đề ngoại tuyến khớp từng từ ngay trên máy kèm nhiều mẫu chữ động có sẵn.
+- 💬 **Phụ đề tự động.** Tạo phụ đề ngoại tuyến khớp từng từ ngay trên máy với tăng tốc GPU, mẫu chữ động có sẵn và xuất `.srt` / `.txt`.
 - 🔍 **Tìm kiếm Footage.** Xem biểu đồ đoạn được tua lại nhiều nhất, cắt hàng loạt đúng cảnh cần dùng mà không cần tải cả video rồi đưa thẳng vào dự án.
 - 📤 **Xuất video tới 4K 60fps.** Hỗ trợ tăng tốc phần cứng (`MP4`, `MOV`, `WebM` kèm Bitrate tùy chỉnh) cho tốc độ xuất nhanh và sắc nét, kèm xuất ảnh tĩnh độ phân giải gốc.
-- 🔄 **Cập nhật OTA ngầm 1 chạm.** Từ bản `v1.0.2` trở đi, các bản cập nhật sau tự tải và áp dụng ngay trong ứng dụng mà không cần chạy lại bộ cài `.exe`.
+- 🔄 **Cập nhật OTA ngầm 1 chạm.** Tự động phát hiện và cài đặt bản mới ngay trong ứng dụng, không cần chạy lại bộ cài `.exe`.
 - 🌐 **Đa ngôn ngữ.** Hỗ trợ sẵn Tiếng Anh & Tiếng Việt, chuyển đổi ngay trong Cài đặt — nhiều ngôn ngữ khác sắp ra mắt.
 
 <br />
@@ -89,7 +89,7 @@ Mọi thứ chạy ngay trên ổ cứng của bạn. Cài xong, kéo thả vide
 - 📱 **Điều khiển từ xa qua Web / Điện thoại.** Kết nối và điều khiển CatCut trên máy tính từ xa qua trình duyệt hoặc điện thoại để theo dõi xuất video, xem lại dự án và kích hoạt dựng mọi lúc mọi nơi.
 - 📈 **Đường cong tốc độ & biểu đồ Keyframe.** Chỉnh tăng/giảm tốc mượt và đồ thị chuyển động trực quan.
 - ⬇️ **Tải video mạng xã hội.** Lưu video và âm thanh đưa thẳng vào dự án.
-- 📝 **Chuyển video sang văn bản.** Tách lời thoại, kịch bản và xuất phụ đề `.srt` / `.txt` ngay trên máy.
+- 📝 **Không gian Chuyển video sang văn bản chuyên biệt.** Tách lời thoại và kịch bản hàng loạt ngay ngoài màn hình chính *(xuất phụ đề `.srt` / `.txt` đã có sẵn ngay trong Trình chỉnh sửa)*.
 - 🍎 **Bộ cài có chữ ký số & macOS.** Bỏ cảnh báo SmartScreen trên Windows và mở rộng hỗ trợ macOS.
 
 ## Yêu cầu hệ thống
@@ -106,14 +106,14 @@ Mọi thứ chạy ngay trên ổ cứng của bạn. Cài xong, kéo thả vide
 
 ## Tải về
 
-Tải bộ cài chính thức cho Windows 10/11 (64-bit) tại [**GitHub Releases**](../../releases/latest) (`CatCut-Setup-1.0.2.exe` · `129.11 MB`).
+Tải bộ cài chính thức cho Windows 10/11 (64-bit) tại [**GitHub Releases**](../../releases/latest) (`CatCut-Setup-1.0.3.exe` · `129.15 MB`).
 
-- **Mã kiểm tra SHA-256:** `526f1123b3e6b13a0b99729f3214cd61ff074dcf2c2314fb427ebcc6dae08ef9`
-- **Kiểm tra VirusTotal:** ✅ [**Xem kết quả quét trực tiếp**](https://www.virustotal.com/gui/file/526f1123b3e6b13a0b99729f3214cd61ff074dcf2c2314fb427ebcc6dae08ef9)
+- **Mã kiểm tra SHA-256:** `d1ae82eaa71914e34cafbf44afca19da89a3fe397cc5e559383ed5512b7abd98`
+- **Kiểm tra VirusTotal:** ✅ [**Xem kết quả quét trực tiếp**](https://www.virustotal.com/gui/file/d1ae82eaa71914e34cafbf44afca19da89a3fe397cc5e559383ed5512b7abd98)
 - **Nền tảng:** ✅ **Windows** (64-bit)
 
 > [!NOTE]
-> **Cảnh báo màn hình xanh Windows SmartScreen:** Do bản v1.0.2 chưa có chứng chỉ ký số trả phí, Windows có thể hiện bảng *"Windows protected your PC"* ở lần cài đầu tiên. Bạn nhấn **More info** (*Thông tin thêm*) › **Run anyway** (*Vẫn chạy*) để tiếp tục cài (bộ cài đã quét trực tiếp trên [VirusTotal](https://www.virustotal.com/gui/file/526f1123b3e6b13a0b99729f3214cd61ff074dcf2c2314fb427ebcc6dae08ef9), khớp đúng mã SHA-256 ở trên).
+> **Cảnh báo màn hình xanh Windows SmartScreen:** Do bản v1.0.3 chưa có chứng chỉ ký số trả phí, Windows có thể hiện bảng *"Windows protected your PC"* ở lần cài đầu tiên. Bạn nhấn **More info** (*Thông tin thêm*) › **Run anyway** (*Vẫn chạy*) để tiếp tục cài (bộ cài đã quét trực tiếp trên [VirusTotal](https://www.virustotal.com/gui/file/d1ae82eaa71914e34cafbf44afca19da89a3fe397cc5e559383ed5512b7abd98), khớp đúng mã SHA-256 ở trên).
 
 ## Bản quyền
 
